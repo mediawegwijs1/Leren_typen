@@ -1161,14 +1161,14 @@ const EASY_WORDS = [
 
 const NORMAL_TEXT = [
   "Vandaag gaat onze klas naar de bibliotheek.",
-  "We lezen rustig, en kiezen een boek.",
+  "We lezen rustig en kiezen een boek.",
   "Sommige kinderen schrijven, anderen tekenen.",
-  "De juf helpt ons, en geeft tips.",
+  "De juf helpt ons en geeft tips.",
   "Daarna lopen we samen naar buiten.",
-  "Op het plein spelen we tikkertje, verstoppertje, en voetbal.",
+  "Op het plein spelen we tikkertje, verstoppertje en voetbal.",
   "Ik praat even met mijn vriend of vriendin, en we lachen.",
   "De zon schijnt, maar er waait een frisse wind.",
-  "We drinken water, eten fruit, en ruimen op.",
+  "We drinken water, eten fruit en ruimen op.",
   "Aan het einde van de dag nemen we afscheid."
 ].join("\n");
 
